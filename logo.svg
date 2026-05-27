@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="redGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff3b4d"/>
+      <stop offset="100%" stop-color="#d30a1a"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="110" cy="110" r="106" fill="#050608"/>
+  <circle cx="110" cy="110" r="96" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="5"/>
+  <path d="M24 124 C52 34 168 42 196 122" fill="none" stroke="url(#redGlow)" stroke-width="24" stroke-linecap="round" filter="url(#softGlow)"/>
+  <path d="M30 148 C58 206 162 196 190 138" fill="none" stroke="url(#redGlow)" stroke-width="20" stroke-linecap="round" opacity="0.85"/>
+  <text x="110" y="96" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="#ffffff" letter-spacing="-3">MADARA</text>
+  <text x="110" y="132" text-anchor="middle" font-family="Orbitron, sans-serif" font-size="14" fill="#f5f7ff" letter-spacing="0.2em">ESPORTS</text>
+</svg>
